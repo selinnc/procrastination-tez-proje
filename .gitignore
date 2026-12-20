@@ -1,0 +1,22 @@
+# Python cache and compiled files
+__pycache__/*
+*.py[cod]
+*$py.class
+
+# Spyder and IDE settings
+.spyproject/
+.spyderproject
+.vscode/
+.idea/
+
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Avast-related folders
+_*avast_*/

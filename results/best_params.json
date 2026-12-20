@@ -1,0 +1,15 @@
+{
+  "model": "HistGradientBoostingRegressor",
+  "loss": "absolute_error",
+  "best_cv_mae_minutes": 27.77430219323616,
+  "best_params": {
+    "min_samples_leaf": 20,
+    "max_leaf_nodes": 15,
+    "max_iter": 200,
+    "learning_rate": 0.03,
+    "l2_regularization": 0.0
+  },
+  "n_splits": 5,
+  "n_iter": 12,
+  "random_state": 42
+}
